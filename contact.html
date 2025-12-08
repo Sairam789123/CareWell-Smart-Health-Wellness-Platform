@@ -21,12 +21,14 @@
 
 <section class="contact">
   <h1>Contact & Appointments</h1>
-  <form>
+  <form onsubmit="return validateForm()">
     <input type="text" placeholder="Your Name" required>
-    <input type="email" placeholder="Your Email" required>
+    <input type="text" id="email" placeholder="Your Email" required>
     <input type="text" placeholder="Subject" required>
     <textarea rows="4" placeholder="Your Message"></textarea>
     <button type="submit">Send Message</button>
+    <p id="message" style="color:red; margin-top:10px;"></p>
+
   </form>
 </section>
 
@@ -34,4 +36,5 @@
   <p>© 2025 CareWell Health Platform | All Rights Reserved</p>
 </footer>
 </body>
+<script src="script.js"></script>
 </html>
