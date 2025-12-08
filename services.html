@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CareWell - Services</title>
   <link rel="stylesheet" href="style.css">
-
 </head>
+
 <body class="services-page">
+
 <header>
   <h2>CareWell</h2>
   <nav>
@@ -21,16 +22,65 @@
 
 <section class="services">
   <h1>Our Services</h1>
+
   <div class="service-grid">
-    <div class="card"><h3>Virtual Consultation</h3><p>Connect with certified doctors and receive professional advice from home.</p></div>
-    <div class="card"><h3>Wellness Tracker</h3><p>Track your daily steps, hydration, and sleep to maintain good health.</p></div>
-    <div class="card"><h3>Mental Health Programs</h3><p>Access therapy and guided meditation programs for mental peace.</p></div>
-    <div class="card"><h3>Diet & Fitness Plans</h3><p>Get personalized diet plans and home workout routines.</p></div>
+
+    
+    <div class="card">
+      <h3>Virtual Consultation</h3>
+      <p>Connect with certified doctors and receive professional advice from home.</p>
+    </div>
+
+    
+    <div class="card">
+      <h3>Wellness Tracker</h3>
+      <p>Track your daily healthy habits.</p>
+
+      <div class="tracker-list">
+        <label class="tracker-item">
+          <input type="checkbox" id="water">
+          <span>Drank enough water</span>
+        </label>
+
+        <label class="tracker-item">
+          <input type="checkbox" id="exercise">
+          <span>Completed workout</span>
+        </label>
+
+        <label class="tracker-item">
+          <input type="checkbox" id="sleep">
+          <span>Slept well</span>
+        </label>
+      </div>
+
+      <button type="button" class="tracker-btn" onclick="trackWellness()">
+        Track Status
+      </button>
+
+      <p id="wellnessMessage" class="tracker-message"></p>
+    </div>
+
+    
+    <div class="card">
+      <h3>Mental Health Programs</h3>
+      <p>Access therapy and guided meditation programs for mental peace.</p>
+    </div>
+
+    
+    <div class="card">
+      <h3>Diet & Fitness Plans</h3>
+      <p>Get personalized diet plans and home workout routines.</p>
+    </div>
+
   </div>
 </section>
 
 <footer>
   <p>© 2025 CareWell Health Platform | All Rights Reserved</p>
 </footer>
+
+
+<script src="script.js"></script>
+
 </body>
 </html>
