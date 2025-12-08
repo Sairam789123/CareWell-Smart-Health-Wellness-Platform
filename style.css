@@ -5,6 +5,15 @@
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
 }
+.logo {
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo:hover {
+  opacity: 0.85;
+}
+
 
 header {
   background: #ffffff;
